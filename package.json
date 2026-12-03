@@ -1,0 +1,12 @@
+{
+  "name": "pane-grid-lab",
+  "version": "1.0.0",
+  "description": "Lay rectangular panes across a board",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/boolean-intersects": "7.5.1",
+    "@turf/helpers": "7.5.1"
+  }
+}
